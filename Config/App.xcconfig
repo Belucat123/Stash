@@ -1,0 +1,9 @@
+// Your own values go in Config/Local.xcconfig, which git ignores:
+//   APP_BUNDLE_ID = com.yourname.stash
+//   DEVELOPMENT_TEAM = your 10-character Apple team ID
+APP_BUNDLE_ID = com.example.stash
+DEVELOPMENT_TEAM =
+
+APP_GROUP_ID = group.$(APP_BUNDLE_ID)
+
+#include? "Local.xcconfig"

@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+__pycache__/
+/build/
+DerivedData/
+/Config/Local.xcconfig
+/Vendor/Python.xcframework/
+/PythonApp/app_packages/
